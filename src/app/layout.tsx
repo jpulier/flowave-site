@@ -15,11 +15,11 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://flowave.co"),
   title: {
-    default: "Flowave | AI-Native Lead Generation at Scale",
+    default: "Flowave | Agentic Acquisition for High-Value Advertisers",
     template: "%s | Flowave",
   },
   description:
-    "Flowave deploys autonomous AI systems that turn organic attention into qualified leads at scale. Performance lead generation infrastructure for high-value verticals.",
+    "Flowave is a data company that buys attention. Agentic funnels turn ad spend into qualified customers in real time, starting with personal injury and consumer finance.",
   keywords: [
     "AI lead generation",
     "performance lead generation",
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Flowave",
-    title: "Flowave | AI-Native Lead Generation at Scale",
+    title: "Flowave | Agentic Acquisition for High-Value Advertisers",
     description:
-      "Flowave deploys autonomous AI systems that turn organic attention into qualified leads at scale.",
+      "Flowave is a data company that buys attention. Agentic funnels turn ad spend into qualified customers in real time.",
     url: "https://flowave.co",
     images: [
       {
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Flowave | AI-Native Lead Generation at Scale",
+    title: "Flowave | Agentic Acquisition for High-Value Advertisers",
     description:
-      "Flowave deploys autonomous AI systems that turn organic attention into qualified leads at scale.",
+      "Flowave is a data company that buys attention. Agentic funnels turn ad spend into qualified customers in real time.",
   },
 };
 
@@ -84,7 +84,7 @@ export default function RootLayout({
               url: "https://flowave.co",
               logo: "https://flowave.co/logo.png",
               description:
-                "Flowave deploys autonomous AI systems that turn organic attention into qualified leads at scale.",
+                "Flowave is a data company that buys attention. Agentic funnels turn ad spend into qualified customers in real time.",
               foundingDate: "2026",
               founders: [
                 {
