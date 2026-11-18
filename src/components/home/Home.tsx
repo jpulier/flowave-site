@@ -83,72 +83,41 @@ export default function Home() {
         <div className="max">
           <h2>A loop that learns with every dollar.</h2>
         </div>
-        <div className="max loop">
-          <div className="ringcol">
-            <svg
-              id="ring"
-              viewBox="-60 -40 560 520"
-              role="img"
-              aria-label="The FloWave loop: Capture, Qualify, Route, Learn, then back to Capture."
-            >
-              <defs>
-                <linearGradient id="arcg" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stopColor="#4FE3CF" />
-                  <stop offset="1" stopColor="#ABA4FF" />
-                </linearGradient>
-                <radialGradient id="glow">
-                  <stop offset="0" stopColor="rgba(79,227,207,.14)" />
-                  <stop offset="1" stopColor="rgba(79,227,207,0)" />
-                </radialGradient>
-              </defs>
-              <circle cx="220" cy="220" r="215" fill="url(#glow)" />
-              <circle cx="220" cy="220" r="170" fill="none" stroke="rgba(180,200,215,.12)" strokeWidth="1.5" />
-              <circle
-                id="arc"
-                cx="220"
-                cy="220"
-                r="170"
-                fill="none"
-                stroke="url(#arcg)"
-                strokeWidth="3"
-                strokeLinecap="round"
-                transform="rotate(-90 220 220)"
-              />
-              <g id="orbit" />
-              <g id="stations" />
-              <text id="cName" x="220" y="238" textAnchor="middle">
-                Capture
-              </text>
-            </svg>
-          </div>
-          <div className="panels">
-            <div className="panel">
+        <div className="max steps">
+          <div className="step">
+            <div className="viz">
+              <canvas data-step="capture" aria-hidden="true" />
+            </div>
+            <div>
               <h3>Capture attention worth paying for.</h3>
-              <p>
-                People make the first version of every ad. Agents turn winners into hundreds of variations and test
-                them across Meta, YouTube, streaming TV and search.
-              </p>
+              <p>People make the first version of every ad. Agents turn winners into hundreds of variations and test them across Meta, YouTube, streaming TV and search.</p>
             </div>
-            <div className="panel">
+          </div>
+          <div className="step">
+            <div className="viz">
+              <canvas data-step="qualify" aria-hidden="true" />
+            </div>
+            <div>
               <h3>Qualify before anyone pays.</h3>
-              <p>
-                Every caller and form is checked against the buyer&apos;s rules in real time. Consent is logged and
-                every answer stays tied to the ad that earned it.
-              </p>
+              <p>Every caller and form is checked against the buyer&apos;s rules in real time. Consent is logged and every answer stays tied to the ad that earned it.</p>
             </div>
-            <div className="panel">
+          </div>
+          <div className="step">
+            <div className="viz">
+              <canvas data-step="route" aria-hidden="true" />
+            </div>
+            <div>
               <h3>Route in under a second.</h3>
-              <p>
-                Qualified callers transfer live. Leads post straight into the buyer&apos;s CRM, with full attribution
-                down to the creative.
-              </p>
+              <p>Qualified callers transfer live. Leads post straight into the buyer&apos;s CRM, with full attribution down to the creative.</p>
             </div>
-            <div className="panel">
+          </div>
+          <div className="step">
+            <div className="viz">
+              <canvas data-step="learn" aria-hidden="true" />
+            </div>
+            <div>
               <h3>Learn from every outcome.</h3>
-              <p>
-                Signed cases and funded loans flow back to the ad platforms. Spend moves to what closes, not what
-                clicks, and the loop turns again.
-              </p>
+              <p>Signed cases and funded loans flow back to the ad platforms. Spend moves to what closes, not what clicks, and the loop turns again.</p>
             </div>
           </div>
         </div>
