@@ -21,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: "https://flowave.co/aeo/cost",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: "https://flowave.co/verticals/personal-injury",
       lastModified: new Date(),
       changeFrequency: "monthly",

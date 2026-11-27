@@ -43,6 +43,7 @@ export default function BestList() {
           <a className="l" href="/aeo">AEO</a>
           <a className="l" href="#counts">Who shows up</a>
           <a className="l" href="#agencies">The agencies</a>
+          <a className="l" href="/aeo/cost">AEO cost</a>
           <a className="btn btn-aqua btn-sm" href="/aeo#scan">Free AI scan</a>
         </nav>
       </div>

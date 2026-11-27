@@ -154,6 +154,10 @@ export default function Aeo() {
               Straight answers about AEO and how we work. Updated November 2026. Comparing agencies? See{" "}
               <a href="/aeo/best-aeo-agencies" style={{ color: "var(--aqua)" }}>
                 the best AEO agencies in 2026
+              </a>{" "}
+              and{" "}
+              <a href="/aeo/cost" style={{ color: "var(--aqua)" }}>
+                what AEO costs
               </a>
               .
             </p>
