@@ -32,9 +32,13 @@ const schema = [
     areaServed: "US",
     offers: {
       "@type": "Offer",
-      price: "5000",
-      priceCurrency: "USD",
-      description: "Monthly AEO retainer. Starts with a free AI visibility scan.",
+      priceSpecification: {
+        "@type": "UnitPriceSpecification",
+        minPrice: "5000",
+        priceCurrency: "USD",
+        unitText: "MONTH",
+      },
+      description: "Monthly AEO retainer, starting at $5,000 a month. Starts with a free AI visibility scan.",
     },
   },
   {

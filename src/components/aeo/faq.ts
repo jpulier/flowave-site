@@ -22,7 +22,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "How much does AEO cost with FloWave?",
-    a: "$5,000 a month. That covers the weekly scans across seven assistants, technical fixes, new pages, outside mentions and outreach, and weekly reporting. Every engagement starts with a free AI visibility scan.",
+    a: "AEO with FloWave starts at $5,000 a month. That covers the weekly scans across seven assistants, technical fixes, new pages, outside mentions and outreach, and weekly reporting. Larger programs with more questions, brands or locations cost more. Every engagement starts with a free AI visibility scan.",
   },
   {
     q: "How do you measure results?",
