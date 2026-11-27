@@ -150,7 +150,13 @@ export default function Aeo() {
         <div className="max faqGrid">
           <div>
             <h2>Questions, answered.</h2>
-            <p className="lead">Straight answers about AEO and how we work. Updated November 2026.</p>
+            <p className="lead">
+              Straight answers about AEO and how we work. Updated November 2026. Comparing agencies? See{" "}
+              <a href="/aeo/best-aeo-agencies" style={{ color: "var(--aqua)" }}>
+                the best AEO agencies in 2026
+              </a>
+              .
+            </p>
           </div>
           <div className="faqs">
             {FAQ.map((f) => (
