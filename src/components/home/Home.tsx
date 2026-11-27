@@ -33,6 +33,7 @@ export default function Home() {
           <a className="l" href="#thesis">Company</a>
           <a className="l" href="#loop">Technology</a>
           <a className="l" href="#verticals">Verticals</a>
+          <a className="l" href="/aeo">AEO</a>
           <a className="btn btn-aqua btn-sm" href="#start">Partner with us</a>
         </nav>
       </div>
@@ -222,7 +223,9 @@ export default function Home() {
       <footer className="gut">
         <div className="max">
           <span>© 2026 FloWave</span>
-          <span>jake@flowave.co</span>
+          <span>
+            <a href="/aeo" style={{ textDecoration: "none" }}>AEO</a> · jake@flowave.co
+          </span>
         </div>
       </footer>
     </div>
